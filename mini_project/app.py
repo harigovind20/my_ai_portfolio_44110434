@@ -246,3 +246,4 @@ if df is not None and not df.empty and all(
 
 else:
     st.info("Upload a valid meeting dataset to analyze meetings.")
+DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "meeting_notes.csv")
