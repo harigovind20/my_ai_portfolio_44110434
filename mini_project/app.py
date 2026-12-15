@@ -4,6 +4,7 @@ from groq import Groq
 import streamlit as st
 import pandas as pd
 import os
+
 # Connect to Groq AI
 api_key = st.secrets.get("GROQ_API_KEY") or os.getenv("GROQ_API_KEY")
 
@@ -12,6 +13,8 @@ if not api_key:
     st.stop()
 
 client = Groq(api_key=api_key)
+
+
 # Function to process meeting notes using Groq AI
 def extract_meeting_details(meeting_notes):
 
@@ -65,6 +68,8 @@ def extract_meeting_details(meeting_notes):
     json.loads(result)
 
     return result
+
+
 # Page configuration
 st.set_page_config(
     page_title="Meeting Notes Action Item Extractor",
@@ -113,10 +118,18 @@ if uploaded_file is not None:
         st.error(f"Unable to read CSV: {e}")
 
 elif use_sample:
-    sample_path = "data/meeting_notes.csv"
+    # Look for the data folder next to app.py
+    sample_path = os.path.join(
+        os.path.dirname(os.path.abspath(__file__)),
+        "data",
+        "meeting_notes.csv"
+    )
 
     if os.path.exists(sample_path):
-        df = pd.read_csv(sample_path)
+        try:
+            df = pd.read_csv(sample_path)
+        except Exception as e:
+            st.error(f"Unable to read sample CSV: {e}")
     else:
         st.error("Sample dataset not found in data folder.")
 
@@ -166,10 +179,7 @@ if df is not None:
 else:
     st.info("Please upload your meeting_notes.csv file to begin.")
 
-# Test Groq AI
-
 # Analyze Selected Meeting Using Groq AI
-
 st.subheader("5. Analyze Meeting Notes")
 
 if df is not None and not df.empty and all(
@@ -246,4 +256,3 @@ if df is not None and not df.empty and all(
 
 else:
     st.info("Upload a valid meeting dataset to analyze meetings.")
-DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "meeting_notes.csv")
