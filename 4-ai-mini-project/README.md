@@ -1,6 +1,6 @@
 # AI Meeting Notes Action Item Extractor
 
-**Live demo:** https://myaiportfolio44110434-camvvkaxaxbubngu4erv7y.streamlit.app/
+**Live demo:** https://myaiportfolio44110434-n3ffpgj4kvdmpfh6kkxm5g.streamlit.app/
 **Type:** Individual AI mini-project (T.I.M.E. Generative AI module)
 
 ## 1. Problem (one line)
