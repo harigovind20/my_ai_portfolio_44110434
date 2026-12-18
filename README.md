@@ -6,7 +6,7 @@
 | **Course / Batch** | T.I.M.E. - Generative AI Module / Batch: ______ |
 | **GitHub username** | harigovind20 |
 | **Repository** | https://github.com/harigovind20/my_ai_portfolio_44110434 |
-| **Mini-project demo** | https://myaiportfolio44110434-camvvkaxaxbubngu4erv7y.streamlit.app/ |
+| **Mini-project demo** | https://myaiportfolio44110434-n3ffpgj4kvdmpfh6kkxm5g.streamlit.app/ |
 
 This repository is my individual portfolio for the Generative AI module. The mini-project and all documents are my own work, produced with AI assistance that is identified in each folder.
 
