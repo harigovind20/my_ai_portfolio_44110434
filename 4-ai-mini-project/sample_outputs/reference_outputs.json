@@ -1,0 +1,27 @@
+{
+  "_note": "HAND-WRITTEN reference answers (not AI output), derived by reading the notes in data/meeting_notes.csv. run_tests.py compares the AI's validated output with these.",
+  "M001": {
+    "summary": ["Sprint planning focused on the customer dashboard.", "Two tasks were assigned with explicit deadlines.", "An export feature was discussed but not decided."],
+    "action_items": [
+      {"task": "Complete the dashboard filter component", "owner": "Priya Shah", "due_date": "2026-09-05", "priority": "Medium"},
+      {"task": "Review the API response structure", "owner": "Karthik Rao", "due_date": "2026-09-04", "priority": "Medium"}
+    ],
+    "unanswered_questions": ["Should an export feature be built? (no decision made)"]
+  },
+  "M002": {
+    "summary": ["Login regression suite passed except password reset on Safari.", "Rohan will reproduce the Safari issue; Meera will rerun the suite after the fix.", "Support for older browser versions is undecided."],
+    "action_items": [
+      {"task": "Reproduce the Safari issue and attach browser logs", "owner": "Rohan Das", "due_date": "2026-09-04", "priority": "Medium"},
+      {"task": "Rerun the full login suite after the fix", "owner": "Meera Nair", "due_date": "Not stated", "priority": "Medium"}
+    ],
+    "unanswered_questions": ["Do older browser versions need support?"]
+  },
+  "M003": {
+    "summary": ["Launch campaign for the student planner was reviewed.", "Social posts and the budget confirmation were assigned.", "A short video was suggested with no owner."],
+    "action_items": [
+      {"task": "Prepare three social media draft posts", "owner": "Ananya Roy", "due_date": "2026-09-07", "priority": "Medium"},
+      {"task": "Confirm the campaign budget with finance", "owner": "Dev Patel", "due_date": "Not stated", "priority": "Medium"}
+    ],
+    "unanswered_questions": ["Should the campaign include a short video? (no owner assigned)"]
+  }
+}
